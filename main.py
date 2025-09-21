@@ -1,8 +1,11 @@
-n1=int(input("enter num1"))
-n2=int(input("enter num2"))
-if n1%n2==0:
-    print(n1,"is divisible by ",n2)
+medical_caues=input("did you have any medical caues y or n:")
+attend=int(input("enter the attendance of the student: "))
+if medical_caues=="y":
+    print(" you are allowed")
 else:
-    print(n1,"is not divisible by",n2)
+    if attend>=75:
+      print("allowed")
+    else:
+       print("not allowed")
 
     
