@@ -1,9 +1,9 @@
 medical_caues=input("did you have any medical caues y or n:")
-attend=int(input("enter the attendance of the student: "))
+age=int(input("enter you age: "))
 if medical_caues=="y":
     print(" you are allowed")
 else:
-    if attend>=75:
+    if age<=10 <= 20:
       print("allowed")
     else:
        print("not allowed")
